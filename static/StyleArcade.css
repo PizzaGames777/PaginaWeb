@@ -63,7 +63,7 @@ y no se pase de los limites. centrar la imagen, bordes y margenes de esta. */
 un borde solido y una animacion de pulso para la sombra*/
 
 .hero {
-  background-image: url('Imgs/FondoPizza.png');
+  background-image: url('../Imgs/FondoPizza.png');
   height: 500px;
   background-size: cover;
   background-position: center;
